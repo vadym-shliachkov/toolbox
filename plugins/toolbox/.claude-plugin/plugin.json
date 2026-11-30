@@ -1,0 +1,8 @@
+{
+  "name": "toolbox",
+  "version": "0.1.0",
+  "description": "Everyday writing tools: turn text into a polished HTML email that pastes cleanly into Spark Mail, Gmail or Outlook, and edit any text so it reads naturally, like a human editor would.",
+  "author": { "name": "Vadym Shliachkov" },
+  "license": "MIT",
+  "keywords": ["email", "html-email", "spark", "outlook", "gmail", "writing", "editing", "humanize", "copyediting"]
+}

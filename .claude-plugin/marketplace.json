@@ -1,0 +1,14 @@
+{
+  "name": "toolbox",
+  "owner": {
+    "name": "Vadym Shliachkov"
+  },
+  "description": "Everyday writing tools: turn text into a polished HTML email that pastes cleanly into Spark Mail, Gmail or Outlook, and edit any text so it reads naturally, like a human editor would.",
+  "plugins": [
+    {
+      "name": "toolbox",
+      "source": "./plugins/toolbox",
+      "description": "Everyday writing tools: turn text into a polished HTML email that pastes cleanly into Spark Mail, Gmail or Outlook, and edit any text so it reads naturally, like a human editor would."
+    }
+  ]
+}
